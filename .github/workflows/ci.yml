@@ -1,5 +1,15 @@
 jobs:
   test:
     runs-on: ubuntu-latest
+
     container:
       image: NAZWA_OBRAZU:TAG
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Use API key
+        run: echo "Sekret został przekazany"
+        env:
+          API_KEY: ${{ secrets.API_KEY }}
