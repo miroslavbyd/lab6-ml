@@ -1,0 +1,5 @@
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container:
+      image: NAZWA_OBRAZU:TAG

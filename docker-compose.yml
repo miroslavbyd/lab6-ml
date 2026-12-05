@@ -1,0 +1,28 @@
+services:
+  train:
+    build: .
+    env_file:
+      - .env.train
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+    mem_limit: 2g
+    cpus: 1.5
+    command: sh -c "python train.py && python -m http.server 5000 --directory /app/models"
+    networks:
+      - ml-network
+
+  visualize:
+    build: ./visualize
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./models:/app
+    depends_on:
+      - train
+    networks:
+      - ml-network
+
+networks:
+  ml-network:
+    driver: bridge
