@@ -1,0 +1,1 @@
+![CI](https://github.com/miroslavbyd/lab6-ml/actions/workflows/ci.yml/badge.svg)
