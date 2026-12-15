@@ -31,7 +31,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'uv run pytest'
+                sh 'PYTHONPATH=. uv run pytest'
             }
         }
     }
