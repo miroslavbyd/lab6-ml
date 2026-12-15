@@ -23,7 +23,7 @@ def load_data(path):
 def split_data(df, test_size, seed):
     """Dzieli DataFrame na X_train, X_test, y_train, y_test."""
     if not isinstance(df, pd.DataFrame):
-        raise TypeError("df musi być obiektem pandas.DataFrame")
+    raise TypeError("df musi być obiektem pandas.DataFrame")
     if df.empty:
         raise ValueError("Nie można dzielić pustego DataFrame")
     if not 0 < float(test_size) < 1:
