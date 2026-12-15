@@ -1,4 +1,5 @@
 import os
+
 import pandas as pd
 from dotenv import load_dotenv
 from sklearn.datasets import load_iris
@@ -9,6 +10,7 @@ load_dotenv()
 DEFAULT_DATA_PATH = os.getenv("DATA_PATH", "sklearn:iris")
 TARGET_COLUMN = os.getenv("TARGET_COLUMN", "target")
 
+
 def load_data(path):
     """Wczytuje dane z CSV lub wbudowany zbiór iris i zwraca DataFrame."""
     if path == "sklearn:iris":
@@ -16,6 +18,7 @@ def load_data(path):
         df = dataset.frame.copy()
         return df
     return pd.read_csv(path)
+
 
 def split_data(df, test_size, seed):
     """Dzieli DataFrame na X_train, X_test, y_train, y_test."""
