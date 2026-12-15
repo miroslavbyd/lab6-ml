@@ -2,5 +2,9 @@ pandas
 python-dotenv
 scikit-learn
 joblib
+<<<<<<< HEAD
 pytest
 ruff
+=======
+pytest
+>>>>>>> 0ea1da7c8bb39703163de57b37fd8f00013aab18

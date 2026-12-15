@@ -1,0 +1,5 @@
+- name: Upload trained model
+  uses: actions/upload-artifact@v4
+  with:
+    name: model
+    path: models/iris_model.joblib
