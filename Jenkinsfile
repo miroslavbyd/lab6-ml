@@ -1,4 +1,3 @@
-
 pipeline {
     agent {
         docker {
@@ -39,8 +38,7 @@ pipeline {
 
     post {
         success {
-            archiveArtifacts artifacts: 'models/iris_model.joblib',
-                             allowEmptyArchive: false
+            archiveArtifacts artifacts: 'models/iris_model.joblib'
         }
     }
 }
