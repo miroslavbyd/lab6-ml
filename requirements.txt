@@ -1,0 +1,9 @@
+pandas
+python-dotenv
+scikit-learn
+joblib
+HEAD
+pytest
+ruff
+pytest
+
